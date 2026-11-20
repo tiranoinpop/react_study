@@ -21,6 +21,8 @@ npm run dev     # 개발 서버 → http://localhost:5173
 | `src/R004 ~ R008_LifeCycleEx.jsx` | 예제 4~8 : 생명주기 함수 (render, constructor, getDerivedStateFromProps, componentDidMount, setState, shouldComponentUpdate) |
 | `src/R009 ~ R015_*.jsx` | 예제 9~15 : ES6 문법 (템플릿 리터럴, var·let·const, 전개 연산자, class, 화살표 함수와 this, forEach, map) |
 | `src/R016_Jquery.jsx` | 예제 16 : React 에서 jQuery 사용 (`npm install jquery`) |
+| `src/R017_Props.jsx` | 예제 17 : props 기본 (`this.props.message`) |
+| `src/R018_PropsDatatype.jsx` | 예제 18 : props 자료형과 propTypes (`npm install prop-types`) |
 
 ## 책(CRA) ↔ 이 프로젝트(Vite)
 
