@@ -28,6 +28,7 @@ npm run dev     # 개발 서버 → http://localhost:5173
 | `src/R024 ~ R028_*.jsx` | 예제 24~28 : state, setState, forceUpdate, Component vs PureComponent |
 | `src/R029_ShallowEqual.jsx` | 예제 29 : 얕은 비교 함수 (`npm install shallow-equal`) |
 | `src/R030 ~ R033_*.jsx` | 예제 30~33 : 함수형 컴포넌트, Hook(useState, useEffect), Fragment, map() 과 key |
+| `src/R034 ~ R040_Reactstrap*.jsx` | 예제 34~40 : reactstrap (Alert, Badge, Breadcrumb, ButtonDropdown, ButtonGroup, Button, Card) (`npm install reactstrap bootstrap`) |
 
 ## 책(CRA) ↔ 이 프로젝트(Vite)
 

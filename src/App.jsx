@@ -2,6 +2,7 @@ import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
+import 'bootstrap/dist/css/bootstrap.css'      // 예제 34~ : Bootstrap 스타일 (페이지 전체에 적용됨)
 import './App.css'
 import ImportConponet from './R003_ImportConponent'
 //import LifecycleEx from './R004_LifeCycleEx'
@@ -33,6 +34,13 @@ import FunctionComponent from './R030_FunctionComponent'
 import ReactHook from './R031_ReactHook'
 import Fragments from './R032_Fragments'
 import ReturnMap from './R033_ReturnMap'
+import ReactstrapAlerts from './R034_ReactstrapAlerts'
+import ReactstrapBadge from './R035_ReactstrapBadge'
+import ReactstrapBreadcrumbs from './R036_ReactstrapBreadcrumbs'
+import ReactstrapButtonDropdown from './R037_ReactstrapButtonDropdown'
+import ReactstrapButtonGroup from './R038_ReactstrapButtonGroup'
+import ReactstrapButtons from './R039_ReactstrapButtons'
+import ReactstrapCard from './R040_ReactstrapCard'
 
 function App() {
   return (
@@ -79,6 +87,13 @@ function App() {
       <ReactHook />
       <Fragments />
       <ReturnMap />
+      <ReactstrapAlerts />
+      <ReactstrapBadge />
+      <ReactstrapBreadcrumbs />
+      <ReactstrapButtonDropdown />
+      <ReactstrapButtonGroup />
+      <ReactstrapButtons />
+      <ReactstrapCard />
     </div>
   )
 }
