@@ -26,6 +26,8 @@ npm run dev     # 개발 서버 → http://localhost:5173
 | `src/R019 ~ R022_*.jsx` | 예제 19~22 : 불린 props, 객체 props(shape), 필수 props(isRequired), 기본값(defaultProps) |
 | `src/R023_PropsNode.jsx` | 예제 23 : props.children (태그 사이의 노드 전달) |
 | `src/R024 ~ R028_*.jsx` | 예제 24~28 : state, setState, forceUpdate, Component vs PureComponent |
+| `src/R029_ShallowEqual.jsx` | 예제 29 : 얕은 비교 함수 (`npm install shallow-equal`) |
+| `src/R030 ~ R033_*.jsx` | 예제 30~33 : 함수형 컴포넌트, Hook(useState, useEffect), Fragment, map() 과 key |
 
 ## 책(CRA) ↔ 이 프로젝트(Vite)
 

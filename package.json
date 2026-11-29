@@ -13,7 +13,8 @@
     "jquery": "^4.0.0",
     "prop-types": "^15.8.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "shallow-equal": "^3.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

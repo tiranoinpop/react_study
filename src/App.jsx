@@ -28,6 +28,11 @@ import SetState from './R025_SetState'
 import ForceUpdate from './R026_ForceUpdate'
 import ReactComponent from './R027_ReactComponent'
 import ReactPureComponent from './R028_ReactPureComponent'
+import ShallowEqual from './R029_ShallowEqual'
+import FunctionComponent from './R030_FunctionComponent'
+import ReactHook from './R031_ReactHook'
+import Fragments from './R032_Fragments'
+import ReturnMap from './R033_ReturnMap'
 
 function App() {
   return (
@@ -69,6 +74,11 @@ function App() {
       <ForceUpdate />
       <ReactComponent />
       <ReactPureComponent />
+      <ShallowEqual />
+      <FunctionComponent contents="[THIS IS FunctionComponent]" />
+      <ReactHook />
+      <Fragments />
+      <ReturnMap />
     </div>
   )
 }
