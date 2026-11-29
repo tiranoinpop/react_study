@@ -22,6 +22,12 @@ import PropsBoolean from './R019_PropsBoolean'
 import PropsObjVal from './R020_PropsObjVal'
 import PropsRequired from './R021_PropsRequired'
 import PropsDefault from './R022_PropsDefault'
+import PropsNode from './R023_PropsNode'
+import ReactState from './R024_ReactState'
+import SetState from './R025_SetState'
+import ForceUpdate from './R026_ForceUpdate'
+import ReactComponent from './R027_ReactComponent'
+import ReactPureComponent from './R028_ReactPureComponent'
 
 function App() {
   return (
@@ -55,6 +61,14 @@ function App() {
       <PropsRequired />
       <PropsDefault ReactNumber={200} />
       <PropsDefault />
+      <PropsNode>
+        <span>node from App.js</span>
+      </PropsNode>
+      <ReactState reactString={"react"} />
+      <SetState />
+      <ForceUpdate />
+      <ReactComponent />
+      <ReactPureComponent />
     </div>
   )
 }

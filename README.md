@@ -24,6 +24,8 @@ npm run dev     # 개발 서버 → http://localhost:5173
 | `src/R017_Props.jsx` | 예제 17 : props 기본 (`this.props.message`) |
 | `src/R018_PropsDatatype.jsx` | 예제 18 : props 자료형과 propTypes (`npm install prop-types`) |
 | `src/R019 ~ R022_*.jsx` | 예제 19~22 : 불린 props, 객체 props(shape), 필수 props(isRequired), 기본값(defaultProps) |
+| `src/R023_PropsNode.jsx` | 예제 23 : props.children (태그 사이의 노드 전달) |
+| `src/R024 ~ R028_*.jsx` | 예제 24~28 : state, setState, forceUpdate, Component vs PureComponent |
 
 ## 책(CRA) ↔ 이 프로젝트(Vite)
 
