@@ -18,6 +18,10 @@ import Map from './R015_Map'
 import Jquery from './R016_Jquery'
 import Greeting from './R017_Props'
 import PropsDatatype from './R018_PropsDatatype'
+import PropsBoolean from './R019_PropsBoolean'
+import PropsObjVal from './R020_PropsObjVal'
+import PropsRequired from './R021_PropsRequired'
+import PropsDefault from './R022_PropsDefault'
 
 function App() {
   return (
@@ -44,6 +48,13 @@ function App() {
         ObjectJson = {{react : "리액트", twohundred : "200"}}
         Function = {() => console.log("FunctionProps : function")}
         />
+      <PropsBoolean BooleanTrueFalse={false} />
+      <PropsBoolean BooleanTrueFalse />
+      <PropsObjVal ObjectJson={{react : "리액트", twohundred : 200}} />
+      <PropsRequired ReactString="리액트" />
+      <PropsRequired />
+      <PropsDefault ReactNumber={200} />
+      <PropsDefault />
     </div>
   )
 }
